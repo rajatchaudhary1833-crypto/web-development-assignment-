@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<!-- saved from url=(0035)http://127.0.0.1:5500/capstone.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>my website</title>
+
+    <style>
+        #A{
+            height: 55px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: white;
+        }
+        #A h2 {
+            color: skyblue;
+            font-size: 22px;
+        }
+        #menu {
+            display: flex;
+            gap: 25px;
+            font-size: 13px;
+        }
+        #home {
+            height: 500px;
+            background-image: linear-gradient(rgba(0,100,180,0.35), rgba(0,100,180,0.35)), url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1400");
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #home h1 {
+            font-size: 38px;
+        }
+
+        #home p {
+            font-size: 15px;
+            line-height: 22px;
+        }
+
+        button {
+            background-color: orange;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+        #destination {
+            text-align: center;
+            padding: 25px;
+        }
+
+        #destination h2 {
+            color: skyblue;
+        }
+
+        #places {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .box {
+            width: 200px;
+            background-color: white;
+            box-shadow: 0px 2px 8px lightgray;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        .box img {
+            width: 100%;
+            height: 130px;
+            object-fit: cover;
+        }
+
+        .box h3 {
+            color: skyblue;
+            margin-left: 10px;
+        }
+
+        .box p {
+            font-size: 12px;
+            margin: 10px;
+            color: gray;
+        }
+
+        #packages {
+            text-align: center;
+            padding: 25px;
+            background-color: #f8fbff;
+        }
+
+        #packages h2 {
+            color: #1684d5;
+        }
+
+        #packagebox {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .pack {
+            width: 250px;
+            background-color: white;
+            padding: 15px;
+            text-align: left;
+            box-shadow: 0px 2px 8px lightgray;
+            border-radius: 10px;
+        }
+
+        .pack h3 {
+            color: #1684d5;
+        }
+
+        .pack p {
+            color: gray;
+            font-size: 13px;
+        }
+
+        .pack h4 {
+            color: orange;
+        }
+
+        #how, #testimonials, #blog, #contact {
+            text-align: center;
+            padding: 35px;
+        }
+
+        #how h2, #testimonials h2, #blog h2, #contact h2 {
+            color: #1684d5;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div id="A">
+
+        <h2>Wanderlust</h2>
+
+        <div id="menu">
+            <div>Destinations</div>
+            <div>Packages</div>
+            <div>How It Works</div>
+            <div>Testimonials</div>
+            <div>Blog</div>
+            <div>Contact</div>
+        </div>
+    </div>
+
+    <div id="home">
+
+        <h1>Explore the World with<br>Wanderlust</h1>
+        <p>
+            Your adventure starts here. Discover breathtaking
+            destinations, curated tours, and unforgettable experiences.</p>
+
+        <button>Start Your Journey</button>
+    </div>
+
+    <div id="destination">
+
+        <h2>Popular Destinations</h2>
+
+        <div id="places">
+            <div class="box">
+                <img src="./my capstone_files/photo-1507525428034-b723cf961d3e">
+                <h3>Maldives</h3>
+                <p>Crystal clear waters and white sandy beaches.</p>
+            </div>
+
+            <div class="box">
+                <img src="./my capstone_files/photo-1502602898657-3e91760cbb34">
+                <h3>Paris</h3>
+                <p>The city of lights and romance awaits you.</p>
+            </div>
+
+            <div class="box">
+                <img src="./my capstone_files/photo-1537996194471-e657df975ab4">
+                <h3>Bali</h3>
+                <p>Experience the magic of tropical paradise.</p>
+            </div>
+
+            <div class="box">
+                <img src="./my capstone_files/photo-1518391846015-55a9cc003b25">
+                <h3>New York</h3>
+                <p>The city that never sleps, full of wanders.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="packages">
+
+        <h2>Tour Packages</h2>
+
+        <div id="packagebox">
+            <div class="pack">
+                <h3>Maldives Escape</h3>
+                <p>Luxury resort and island hopping.</p>
+                <h4>70000</h4>
+                <button>Book Now</button>
+            </div>
+
+            <div class="pack">
+                <h3>Paris Discovery</h3>
+                <p>Eiffel Tower, Louvre and Syine cruise.</p>
+                <h4>50000</h4>
+                <button>Book Now</button>
+            </div>
+
+            <div class="pack">
+                <h3>Bali Adventure</h3>
+                <p>Temples, rice terraces and beaches.</p>
+                <h4>20000</h4>
+                <button>Book Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="how">
+        <h2>How It Works</h2>
+        <p>Choose your destination, book your trip and enjoy your journey.</p>
+    </div>
+
+    <div id="testimonials">
+        <h2>What Our Customers Say</h2>
+        <p>Amazing experience! We enjoyed every moment of our trip.</p>
+
+    </div>
+
+    <div id="blog">
+        <h2>Latest Travel Blogs</h2>
+        <p>Explore new places and discover travel stories.</p>
+    </div>
+
+    <div id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: rajatchaudhary1833@gmail.com</p>
+    </div>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
